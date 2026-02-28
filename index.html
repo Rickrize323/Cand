@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:wght@300;400;600&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet">
+  <title>Candilejas — Café & Bistró</title>
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════ HEADER ═══════════════════════════════════ -->
+  <div class="Header">
+    <div class="header-inner">
+      <div class="header-ornament">✦</div>
+      <h1 id="titulo">Candilejas</h1>
+      <h2 id="eslogan"><!-- Aquí va el eslogan --></h2>
+      <p class="header-sub">Café · Bistró · Salvatierra, Pueblo Mágico</p>
+      <nav class="header-nav">
+        <a href="#eventos">Temporada</a>
+        <a href="#menu">Menú</a>
+        <a href="#galeria">Galería</a>
+        <a href="#informacion">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════ EVENTOS ═══════════════════════════════════ -->
+  <section id="eventos" class="eventos">
+    <div class="section-header">
+      <span class="section-label">De temporada</span>
+      <h2 class="section-title">Especiales del momento</h2>
+      <p class="section-desc">Platillos y bebidas que celebran la temporada. Disponibles por tiempo limitado.</p>
+    </div>
+    <div class="eventos-grid">
+      <!-- Tarjeta de evento — duplica este bloque para agregar más -->
+      <div class="evento-card" data-title="Latte de Temporada" data-price="$75" data-desc="Un latte especial preparado con los sabores de la temporada. Cremoso, aromático y perfectamente equilibrado." data-img="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=800">
+        <div class="evento-img-wrap">
+          <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=600" alt="Latte de Temporada">
+          <div class="evento-overlay"><span>Ver más</span></div>
+        </div>
+        <div class="evento-info">
+          <h3>Latte de Temporada</h3>
+          <span class="precio">$75</span>
+        </div>
+      </div>
+
+      <div class="evento-card" data-title="Tarta de Higo y Queso" data-price="$90" data-desc="Tarta artesanal con base de mantequilla, relleno suave de queso crema y mermelada de higo de temporada." data-img="https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?w=800">
+        <div class="evento-img-wrap">
+          <img src="https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?w=600" alt="Tarta de Higo">
+          <div class="evento-overlay"><span>Ver más</span></div>
+        </div>
+        <div class="evento-info">
+          <h3>Tarta de Higo y Queso</h3>
+          <span class="precio">$90</span>
+        </div>
+      </div>
+
+      <div class="evento-card" data-title="Emparedado de Temporada" data-price="$85" data-desc="Emparedado en pan artesanal con ingredientes frescos de temporada, acompañado de ensalada de la casa." data-img="https://images.unsplash.com/photo-1528736235302-52922df5c122?w=800">
+        <div class="evento-img-wrap">
+          <img src="https://images.unsplash.com/photo-1528736235302-52922df5c122?w=600" alt="Emparedado">
+          <div class="evento-overlay"><span>Ver más</span></div>
+        </div>
+        <div class="evento-info">
+          <h3>Emparedado de Temporada</h3>
+          <span class="precio">$85</span>
+        </div>
+      </div>
+
+      <div class="evento-card" data-title="Pastel del Chef" data-price="$65" data-desc="Pastel especial preparado por nuestro chef con la receta secreta de la casa. Cambia cada semana." data-img="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800">
+        <div class="evento-img-wrap">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600" alt="Pastel del Chef">
+          <div class="evento-overlay"><span>Ver más</span></div>
+        </div>
+        <div class="evento-info">
+          <h3>Pastel del Chef</h3>
+          <span class="precio">$65</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ MENÚ ═══════════════════════════════════ -->
+  <section id="menu" class="menu">
+    <div class="section-header light">
+      <span class="section-label">Lo que ofrecemos</span>
+      <h2 class="section-title">Nuestro Menú</h2>
+    </div>
+
+    <!-- ── Categoría: Cafés ── -->
+    <div class="menu-categoria">
+      <h3 class="categoria-titulo">☕ Cafés</h3>
+      <div class="carousel-wrapper">
+        <button class="carousel-btn prev" aria-label="Anterior">‹</button>
+        <div class="carousel-track-container">
+          <div class="carousel-track">
+            <!-- Ítem del carrusel — duplica para agregar más -->
+            <div class="menu-item" data-title="Americano" data-price="$45" data-desc="Espresso largo con agua caliente. Intenso y limpio, ideal para comenzar el día." data-img="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800">
+              <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400" alt="Americano">
+              <div class="menu-item-info"><span>Americano</span><span class="precio">$45</span></div>
+            </div>
+            <div class="menu-item" data-title="Cappuccino" data-price="$55" data-desc="Espresso con leche vaporizada y espuma cremosa. El clásico italiano." data-img="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=800">
+              <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400" alt="Cappuccino">
+              <div class="menu-item-info"><span>Cappuccino</span><span class="precio">$55</span></div>
+            </div>
+            <div class="menu-item" data-title="Latte" data-price="$60" data-desc="Espresso suavizado con abundante leche vaporizada. Cremoso y reconfortante." data-img="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=800">
+              <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400" alt="Latte">
+              <div class="menu-item-info"><span>Latte</span><span class="precio">$60</span></div>
+            </div>
+            <div class="menu-item" data-title="Mocha" data-price="$65" data-desc="Latte con chocolate oscuro. El equilibrio perfecto entre café y dulce." data-img="https://images.unsplash.com/photo-1534778101976-62847782c213?w=800">
+              <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?w=400" alt="Mocha">
+              <div class="menu-item-info"><span>Mocha</span><span class="precio">$65</span></div>
+            </div>
+            <div class="menu-item" data-title="Cold Brew" data-price="$70" data-desc="Café preparado en frío durante 12 horas. Suave, concentrado y refrescante." data-img="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=800">
+              <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=400" alt="Cold Brew">
+              <div class="menu-item-info"><span>Cold Brew</span><span class="precio">$70</span></div>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-btn next" aria-label="Siguiente">›</button>
+      </div>
+    </div>
+
+    <!-- ── Categoría: Emparedados ── -->
+    <div class="menu-categoria">
+      <h3 class="categoria-titulo">🥪 Emparedados</h3>
+      <div class="carousel-wrapper">
+        <button class="carousel-btn prev" aria-label="Anterior">‹</button>
+        <div class="carousel-track-container">
+          <div class="carousel-track">
+            <div class="menu-item" data-title="Club Candilejas" data-price="$95" data-desc="Triple piso de pan tostado con pollo, tocino, lechuga, jitomate y mayonesa de la casa." data-img="https://images.unsplash.com/photo-1553909489-cd47e0907980?w=800">
+              <img src="https://images.unsplash.com/photo-1553909489-cd47e0907980?w=400" alt="Club Candilejas">
+              <div class="menu-item-info"><span>Club Candilejas</span><span class="precio">$95</span></div>
+            </div>
+            <div class="menu-item" data-title="Caprese" data-price="$80" data-desc="Pan ciabatta con mozzarella fresca, jitomate, albahaca y vinagreta de balsámico." data-img="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=800">
+              <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400" alt="Caprese">
+              <div class="menu-item-info"><span>Caprese</span><span class="precio">$80</span></div>
+            </div>
+            <div class="menu-item" data-title="Pollo Pesto" data-price="$90" data-desc="Pan artesanal con pollo a la plancha, pesto de albahaca, jitomates deshidratados y arugula." data-img="https://images.unsplash.com/photo-1528736235302-52922df5c122?w=800">
+              <img src="https://images.unsplash.com/photo-1528736235302-52922df5c122?w=400" alt="Pollo Pesto">
+              <div class="menu-item-info"><span>Pollo Pesto</span><span class="precio">$90</span></div>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-btn next" aria-label="Siguiente">›</button>
+      </div>
+    </div>
+
+    <!-- ── Categoría: Postres ── -->
+    <div class="menu-categoria">
+      <h3 class="categoria-titulo">🍰 Postres</h3>
+      <div class="carousel-wrapper">
+        <button class="carousel-btn prev" aria-label="Anterior">‹</button>
+        <div class="carousel-track-container">
+          <div class="carousel-track">
+            <div class="menu-item" data-title="Cheesecake" data-price="$75" data-desc="Cheesecake cremoso de queso Philadelphia con coulis de frutos rojos." data-img="https://images.unsplash.com/photo-1567327613485-fbe7b861b8a7?w=800">
+              <img src="https://images.unsplash.com/photo-1567327613485-fbe7b861b8a7?w=400" alt="Cheesecake">
+              <div class="menu-item-info"><span>Cheesecake</span><span class="precio">$75</span></div>
+            </div>
+            <div class="menu-item" data-title="Brownie" data-price="$60" data-desc="Brownie de chocolate semi-amargo con nuez, servido tibio con helado de vainilla." data-img="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=800">
+              <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=400" alt="Brownie">
+              <div class="menu-item-info"><span>Brownie</span><span class="precio">$60</span></div>
+            </div>
+            <div class="menu-item" data-title="Tiramisú" data-price="$80" data-desc="El clásico italiano preparado con mascarpone, café espresso y cacao." data-img="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=800">
+              <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=400" alt="Tiramisú">
+              <div class="menu-item-info"><span>Tiramisú</span><span class="precio">$80</span></div>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-btn next" aria-label="Siguiente">›</button>
+      </div>
+    </div>
+
+    <!-- INSTRUCCIÓN: Para agregar una nueva categoría, copia el bloque .menu-categoria completo -->
+
+  </section>
+
+  <!-- ═══════════════════════════════════ GALERÍA ═══════════════════════════════════ -->
+  <section id="galeria" class="galeria">
+    <div class="section-header">
+      <span class="section-label">Nuestro espacio</span>
+      <h2 class="section-title">Galería</h2>
+      <p class="section-desc">Un rincón cálido en el corazón de Salvatierra.</p>
+    </div>
+    <div class="galeria-grid">
+      <!-- Reemplaza los src con fotos reales del establecimiento -->
+      <div class="galeria-item tall"><img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=800" alt="Interior del café"></div>
+      <div class="galeria-item"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600" alt="Mesa de café"></div>
+      <div class="galeria-item"><img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=600" alt="Ambiente"></div>
+      <div class="galeria-item wide"><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1000" alt="Bar de café"></div>
+      <div class="galeria-item"><img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=600" alt="Detalle"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ INFORMACIÓN ═══════════════════════════════════ -->
+  <section id="informacion" class="informacion">
+    <div class="section-header light">
+      <span class="section-label">Conócenos</span>
+      <h2 class="section-title">Nuestra Historia</h2>
+    </div>
+    <div class="informacion-contenido">
+      <div class="historia-texto">
+        <!-- Reemplaza con la historia real del café -->
+        <p class="historia-intro">En el corazón de Salvatierra, Pueblo Mágico de Guanajuato, nació Candilejas.</p>
+        <p>Un espacio donde el aroma del café de especialidad se mezcla con la calidez de los muros históricos. Aquí cada taza cuenta una historia, cada platillo lleva el alma de nuestra tierra.</p>
+        <p>Somos más que un café — somos un punto de encuentro, un lugar donde el tiempo se detiene y los momentos se vuelven recuerdos.</p>
+        <!-- Agrega más párrafos según necesites -->
+      </div>
+      <div class="historia-datos">
+        <div class="dato">
+          <span class="dato-num">—</span>
+          <span class="dato-label">Fundado en Salvatierra</span>
+        </div>
+        <div class="dato">
+          <span class="dato-num">☕</span>
+          <span class="dato-label">Café de especialidad</span>
+        </div>
+        <div class="dato">
+          <span class="dato-num">✦</span>
+          <span class="dato-label">Pueblo Mágico</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Horarios -->
+    <div class="horarios">
+      <h3>Horarios</h3>
+      <div class="horarios-grid">
+        <div class="horario-item"><span>Lunes — Viernes</span><span>8:00 — 20:00</span></div>
+        <div class="horario-item"><span>Sábado</span><span>9:00 — 21:00</span></div>
+        <div class="horario-item"><span>Domingo</span><span>10:00 — 18:00</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ UBICACIÓN ═══════════════════════════════════ -->
+  <section id="ubicacion" class="ubicacion">
+    <div class="section-header">
+      <span class="section-label">Visítanos</span>
+      <h2 class="section-title">¿Dónde encontrarnos?</h2>
+      <p class="section-desc">Salvatierra, Guanajuato — en el corazón del Pueblo Mágico.</p>
+    </div>
+    <div class="mapa-container">
+      <!-- Reemplaza el src con el embed real de Google Maps de Candilejas -->
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60490.4!2d-100.8777!3d20.2139!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x842ec4f0e5555555%3A0x0!2sSalvatierra%2C+Guanajuato!5e0!3m2!1ses!2smx!4v1"
+        width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade" title="Ubicación de Candilejas">
+      </iframe>
+    </div>
+    <div class="direccion-info">
+      <p>📍 <strong>Dirección:</strong> <!-- Agrega la dirección exacta aquí --></p>
+      <p>📞 <strong>Teléfono:</strong> <!-- Agrega teléfono --></p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ CONTACTO (Redes) ═══════════════════════════════════ -->
+  <section id="contacto" class="contacto">
+    <div class="section-header light">
+      <span class="section-label">Síguenos</span>
+      <h2 class="section-title">Contáctanos</h2>
+    </div>
+    <div class="redes-grid">
+      <a href="https://wa.me/524000000000" class="red-social whatsapp" target="_blank" rel="noopener">
+        <!-- Reemplaza el número con el WhatsApp real -->
+        <div class="red-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </div>
+        <div class="red-info">
+          <span class="red-nombre">WhatsApp</span>
+          <span class="red-handle">Escríbenos directamente</span>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/mi.candilejas?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="red-social instagram" target="_blank" rel="noopener">
+        <!-- Reemplaza con el usuario real de Instagram -->
+        <div class="red-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </div>
+        <div class="red-info">
+          <span class="red-nombre">Instagram</span>
+          <span class="red-handle">@candilejas</span>
+        </div>
+      </a>
+
+      <a href="https://l.instagram.com/?u=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D100076272091635%26utm_source%3Dig%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio&e=AT6U2accnOvT45LxXo-0TXDl2qQeBDW-SiSW5KNjWkCwHpRFK4YkaMLMAV_tcOM0N3SuohW8YJZMl54MlhT7Tig0K9nrrdiFeHZl0gpGhg" class="red-social facebook" target="_blank" rel="noopener">
+        <!-- Reemplaza con la página real de Facebook -->
+        <div class="red-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </div>
+        <div class="red-info">
+          <span class="red-nombre">Facebook</span>
+          <span class="red-handle">Candilejas Café</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ FOOTER ═══════════════════════════════════ -->
+  <footer class="footer" id="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h3>Candilejas</h3>
+        <p>Café · Bistró · Salvatierra</p>
+        <p>Pueblo Mágico, Guanajuato</p>
+      </div>
+      <div class="footer-links">
+        <a href="#eventos">Temporada</a>
+        <a href="#menu">Menú</a>
+        <a href="#galeria">Galería</a>
+        <a href="#informacion">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <div class="footer-contacto">
+        <p><!-- Dirección --></p>
+        <p><!-- Teléfono --></p>
+        <p><!-- Email --></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Candilejas. Hecho con ♥ en Salvatierra.</p>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════ MODAL ═══════════════════════════════════ -->
+  <div class="modal-overlay" id="modal">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div class="modal-img-wrap">
+        <img id="modalImg" src="" alt="">
+      </div>
+      <div class="modal-content">
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc"></p>
+        <span class="modal-price" id="modalPrice"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
